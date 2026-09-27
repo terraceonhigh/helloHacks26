@@ -15,7 +15,7 @@ _SOURCE = re.compile(r"^[a-z][a-z0-9_]{0,39}$")
 # regex alone still lets an anonymous POST to the public /api/normalize
 # dynamically import ANY hub.<word> module that happens to exist (PM review
 # on #97/#84). Every module here has a reviewed, tested parse_capture().
-CAPTURE_SOURCES = frozenset({"canvas", "prairielearn", "moodle", "blackboard", "piazza"})
+CAPTURE_SOURCES = frozenset({"canvas", "prairielearn"})
 
 
 def parse(capture):
