@@ -1062,15 +1062,14 @@ export default function App() {
             <div className="avatar">SD</div>
             <div className="min-w-0 flex-1">
               <div className="truncate text-sm font-bold">Stu Dent</div>
-              <div className="truncate text-xs text-[var(--muted)]">Student</div>
             </div>
             <AppButton
               ariaLabel="Settings"
               onClick={() => { setActiveNav("Settings"); setMobileNav(false); }}
-              className={`icon-button gap-1.5 px-2 ${activeNav === "Settings" ? "nav-item-active" : ""}`}
+              className={`nav-item ${activeNav === "Settings" ? "nav-item-active" : ""}`}
             >
               <Icon name="settings" className="size-4" />
-              <span className="text-xs font-bold">Settings</span>
+              <span>Settings</span>
             </AppButton>
           </div>
         </div>
